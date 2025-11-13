@@ -1,0 +1,23 @@
+# Node modules (do not upload large dependencies)
+node_modules/
+
+# Environment variables (keep your secrets safe)
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE/editor folders (optional)
+.vscode/
+.idea/
+
+# Build or temporary files (if any)
+dist/
+build/
+coverage/
